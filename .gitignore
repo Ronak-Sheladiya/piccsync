@@ -34,7 +34,6 @@ pnpm-debug.log*
 *.sw?
 
 # OS files
-.DS_Store
 Thumbs.db
 
 # Temporary files
